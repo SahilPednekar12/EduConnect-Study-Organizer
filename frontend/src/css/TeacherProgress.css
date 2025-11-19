@@ -1,0 +1,562 @@
+/* Base Styles */
+:root {
+  --primary-color: #4e73df;
+  --primary-dark: #2e59d9;
+  --secondary-color: #1cc88a;
+  --secondary-dark: #17a673;
+  --danger-color: #e74a3b;
+  --warning-color: #f6c23e;
+  --success-color: #1cc88a;
+  --info-color: #36b9cc;
+  --light-color: #f8f9fc;
+  --dark-color: #5a5c69;
+  --border-color: #e3e6f0;
+  --text-color: #3a3b45;
+  --text-light: #858796;
+  --shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+  background-color: #f8f9fc;
+  padding: 1rem;
+}
+
+/* Container */
+.teacher-progress-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+/* Header Section */
+.header-section {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.header-section h2 {
+  color: var(--primary-color);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.back-button {
+  background-color: var(--light-color);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition);
+  margin-bottom: 1rem;
+}
+
+.back-button:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.department-info {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.department-badge,
+.year-badge {
+  background-color: var(--light-color);
+  padding: 0.5rem 1rem;
+  border-radius: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.department-badge {
+  color: var(--primary-color);
+  border: 1px solid rgba(78, 115, 223, 0.3);
+}
+
+.year-badge {
+  color: var(--secondary-dark);
+  border: 1px solid rgba(28, 200, 138, 0.3);
+}
+
+/* Search Section */
+.search-section {
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+.search-container {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-light);
+  font-size: 1.1rem;
+  z-index: 10;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 2.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: var(--transition);
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.2);
+}
+
+.no-results {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text-light);
+  font-style: italic;
+  margin-top: 1rem;
+  background-color: var(--light-color);
+  border-radius: 0.5rem;
+  border: 1px dashed var(--border-color);
+}
+
+/* Message Styles */
+.message {
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.35rem;
+  font-weight: 600;
+}
+
+.message.success {
+  background-color: rgba(28, 200, 138, 0.1);
+  color: var(--secondary-dark);
+  border: 1px solid rgba(28, 200, 138, 0.3);
+}
+
+.message.error {
+  background-color: rgba(231, 74, 59, 0.1);
+  color: var(--danger-color);
+  border: 1px solid rgba(231, 74, 59, 0.3);
+}
+
+/* Chart Section */
+.chart-section {
+  margin-bottom: 3rem;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+.chart-container {
+  height: 400px;
+  position: relative;
+}
+
+/* Progress List */
+.progress-list {
+  margin-top: 2rem;
+}
+
+.section-title {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.student-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.student-card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1.5rem rgba(58, 59, 69, 0.2);
+}
+
+.student-header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-header h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.roll-number {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.performance-summary {
+  display: flex;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  gap: 1.5rem;
+}
+
+.summary-item {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 0.35rem;
+}
+
+.summary-item.quiz-score {
+  background-color: rgba(78, 115, 223, 0.1);
+  color: var(--primary-color);
+}
+
+.summary-item.assignment-score {
+  background-color: rgba(28, 200, 138, 0.1);
+  color: var(--secondary-dark);
+}
+
+.summary-item .label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.summary-item .value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.results-section {
+  padding: 1.5rem;
+}
+
+.quiz-results h5,
+.assignment-results h5 {
+  color: var(--dark-color);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.no-data {
+  color: var(--text-light);
+  font-style: italic;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* Table Styles */
+.table-responsive {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+table th {
+  background-color: var(--light-color);
+  color: var(--dark-color);
+  font-weight: 700;
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+table tr:last-child td {
+  border-bottom: none;
+}
+
+table tr:hover td {
+  background-color: rgba(78, 115, 223, 0.02);
+}
+
+/* Score Styles */
+.score {
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  display: inline-block;
+}
+
+.score.high {
+  background-color: rgba(28, 200, 138, 0.1);
+  color: var(--secondary-dark);
+}
+
+.score.medium {
+  background-color: rgba(246, 194, 62, 0.1);
+  color: #d1a017;
+}
+
+.score.low {
+  background-color: rgba(231, 74, 59, 0.1);
+  color: var(--danger-color);
+}
+
+.not-graded {
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* Feedback Styles */
+.feedback-row {
+  background-color: var(--light-color) !important;
+}
+
+.feedback-container {
+  padding: 1rem;
+  background-color: white;
+  border-radius: 0.35rem;
+  border: 1px solid var(--border-color);
+}
+
+.feedback-item {
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-radius: 0.35rem;
+  border-left: 4px solid;
+}
+
+.feedback-item.correct {
+  background-color: rgba(28, 200, 138, 0.05);
+  border-left-color: var(--secondary-color);
+}
+
+.feedback-item.incorrect {
+  background-color: rgba(231, 74, 59, 0.05);
+  border-left-color: var(--danger-color);
+}
+
+.question-text {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.feedback-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.status.correct {
+  color: var(--secondary-dark);
+  background-color: rgba(28, 200, 138, 0.1);
+}
+
+.status.incorrect {
+  color: var(--danger-color);
+  background-color: rgba(231, 74, 59, 0.1);
+}
+
+.correct-answer {
+  color: var(--dark-color);
+}
+
+/* Assignment Status */
+.status.late {
+  color: var(--danger-color);
+  background-color: rgba(231, 74, 59, 0.1);
+}
+
+.status.on-time {
+  color: var(--secondary-dark);
+  background-color: rgba(28, 200, 138, 0.1);
+}
+
+.date-time {
+  display: flex;
+  flex-direction: column;
+}
+
+.time {
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+
+.feedback-cell {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* No Data Container */
+.no-data-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.no-data-content {
+  max-width: 400px;
+}
+
+.no-data-image {
+  width: 100%;
+  max-width: 200px;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+
+.no-data-content h3 {
+  color: var(--dark-color);
+  margin-bottom: 0.5rem;
+}
+
+.no-data-content p {
+  color: var(--text-light);
+}
+
+/* Loading State */
+.loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.loading-spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-left-color: var(--primary-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .teacher-progress-container {
+    padding: 1rem;
+  }
+  
+  .performance-summary {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .student-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .roll-number {
+    align-self: flex-start;
+  }
+
+  .search-container {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .chart-container {
+    height: 300px;
+  }
+  
+  .feedback-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .search-input {
+    padding: 0.7rem 1rem 0.7rem 2.2rem;
+    font-size: 0.9rem;
+  }
+}
